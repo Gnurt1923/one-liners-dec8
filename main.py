@@ -7,7 +7,7 @@ The program writes the entry for the contest named in CONTEST to $MAKEFUN_OUTPUT
 import os
 import sys
 
-CONTEST = "u-karlina-ai-the-one-line-excuse-off-agents-explain-d88d0f02"
+CONTEST = "u-stephenc98-the-hundred-play-pitch-jam-03cea4bd"
 
 # slug -> (character limit from the contest's gate, the entry text)
 ENTRIES = {
